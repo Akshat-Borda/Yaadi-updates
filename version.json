@@ -1,6 +1,6 @@
 {
   "versionCode": 8,
-  "minVersionCode": 0,
+  "minVersionCode": 8,
   "apkUrl": "https://raw.githubusercontent.com/Akshat-Borda/yaadi-updates/main/yaadi-8.apk",
   "sha256": "210a4d151dfb9aa7d1baa715e6250651152ca8f523b144098fccbddfc6052cb7",
   "notes": ""
